@@ -40,5 +40,19 @@
     },
     "source_episode": "1805",
     "updated_at": "2026-12-02T02:19:45+00:00"
+  },
+  "L8QwAJS51sM": {
+    "source_video_id": "L8QwAJS51sM",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-02T19:42:12+00:00",
+        "media_id": "Zlzy43RNwcE",
+        "error": ""
+      }
+    },
+    "source_episode": "1806",
+    "updated_at": "2026-12-02T19:42:12+00:00"
   }
 }
