@@ -54,5 +54,19 @@
     },
     "source_episode": "1806",
     "updated_at": "2026-12-02T19:42:12+00:00"
+  },
+  "njNzyUtSoRc": {
+    "source_video_id": "njNzyUtSoRc",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-03T19:34:26+00:00",
+        "media_id": "ecjdSi_OLWs",
+        "error": ""
+      }
+    },
+    "source_episode": "1807",
+    "updated_at": "2026-12-03T19:34:26+00:00"
   }
 }
