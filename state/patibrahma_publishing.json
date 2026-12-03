@@ -40,5 +40,19 @@
     },
     "source_episode": "483",
     "updated_at": "2026-12-02T19:35:16+00:00"
+  },
+  "b3Dj1J5A3J4": {
+    "source_video_id": "b3Dj1J5A3J4",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-03T19:39:05+00:00",
+        "media_id": "prNAJin6ZBs",
+        "error": ""
+      }
+    },
+    "source_episode": "484",
+    "updated_at": "2026-12-03T19:39:05+00:00"
   }
 }
