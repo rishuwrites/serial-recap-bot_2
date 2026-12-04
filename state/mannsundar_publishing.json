@@ -68,5 +68,19 @@
     },
     "source_episode": "1807",
     "updated_at": "2026-12-03T19:34:26+00:00"
+  },
+  "obFdifFtQW0": {
+    "source_video_id": "obFdifFtQW0",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-04T19:34:58+00:00",
+        "media_id": "RmuTMucoQMs",
+        "error": ""
+      }
+    },
+    "source_episode": "1808",
+    "updated_at": "2026-12-04T19:34:58+00:00"
   }
 }
