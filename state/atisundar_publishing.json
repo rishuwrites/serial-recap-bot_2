@@ -96,5 +96,19 @@
     },
     "source_episode": "1230",
     "updated_at": "2026-12-05T19:40:01+00:00"
+  },
+  "eoqjlptxjrc": {
+    "source_video_id": "eoqjlptxjrc",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-06T19:34:49+00:00",
+        "media_id": "bHmZrRGNcOQ",
+        "error": ""
+      }
+    },
+    "source_episode": "1231",
+    "updated_at": "2026-12-06T19:34:49+00:00"
   }
 }
