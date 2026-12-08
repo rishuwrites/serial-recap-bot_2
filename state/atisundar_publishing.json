@@ -110,5 +110,19 @@
     },
     "source_episode": "1231",
     "updated_at": "2026-12-06T19:34:49+00:00"
+  },
+  "KDys467kN_o": {
+    "source_video_id": "KDys467kN_o",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-08T19:45:55+00:00",
+        "media_id": "kw5JcNxmGAg",
+        "error": ""
+      }
+    },
+    "source_episode": "1232",
+    "updated_at": "2026-12-08T19:45:55+00:00"
   }
 }
