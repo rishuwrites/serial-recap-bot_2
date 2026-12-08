@@ -82,5 +82,19 @@
     },
     "source_episode": "486",
     "updated_at": "2026-12-05T19:35:19+00:00"
+  },
+  "4qWnN_4_Uhk": {
+    "source_video_id": "4qWnN_4_Uhk",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-08T19:45:50+00:00",
+        "media_id": "gmjUCzVrqXQ",
+        "error": ""
+      }
+    },
+    "source_episode": "488",
+    "updated_at": "2026-12-08T19:45:50+00:00"
   }
 }
