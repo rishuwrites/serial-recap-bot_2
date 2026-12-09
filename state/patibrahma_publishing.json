@@ -96,5 +96,19 @@
     },
     "source_episode": "488",
     "updated_at": "2026-12-08T19:45:50+00:00"
+  },
+  "RkiPF-xrmzA": {
+    "source_video_id": "RkiPF-xrmzA",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-09T19:41:05+00:00",
+        "media_id": "hVtGUy8QY4M",
+        "error": ""
+      }
+    },
+    "source_episode": "489",
+    "updated_at": "2026-12-09T19:41:05+00:00"
   }
 }
