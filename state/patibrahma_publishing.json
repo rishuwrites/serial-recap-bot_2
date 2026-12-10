@@ -110,5 +110,19 @@
     },
     "source_episode": "489",
     "updated_at": "2026-12-09T19:41:05+00:00"
+  },
+  "jhAjDyjCQ5Q": {
+    "source_video_id": "jhAjDyjCQ5Q",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-10T19:41:39+00:00",
+        "media_id": "a--xJMJE4yI",
+        "error": ""
+      }
+    },
+    "source_episode": "490",
+    "updated_at": "2026-12-10T19:41:39+00:00"
   }
 }
