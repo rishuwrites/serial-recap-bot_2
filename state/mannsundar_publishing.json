@@ -152,5 +152,19 @@
     },
     "source_episode": "1814",
     "updated_at": "2026-12-10T19:50:39+00:00"
+  },
+  "j-NkIvrIyjc": {
+    "source_video_id": "j-NkIvrIyjc",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-11T19:35:32+00:00",
+        "media_id": "hWDOPNeimz0",
+        "error": ""
+      }
+    },
+    "source_episode": "1815",
+    "updated_at": "2026-12-11T19:35:32+00:00"
   }
 }
