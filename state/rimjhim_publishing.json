@@ -152,5 +152,19 @@
     },
     "source_episode": "421",
     "updated_at": "2026-12-10T19:41:50+00:00"
+  },
+  "4GaeCJj3CO4": {
+    "source_video_id": "4GaeCJj3CO4",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-11T19:36:13+00:00",
+        "media_id": "s2vUAZs7YD8",
+        "error": ""
+      }
+    },
+    "source_episode": "422",
+    "updated_at": "2026-12-11T19:36:13+00:00"
   }
 }
