@@ -138,5 +138,19 @@
     },
     "source_episode": "59",
     "updated_at": "2026-12-11T19:36:29+00:00"
+  },
+  "Us5t2RuN5ZI": {
+    "source_video_id": "Us5t2RuN5ZI",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-12T19:34:41+00:00",
+        "media_id": "Lg3DA_j3dYU",
+        "error": ""
+      }
+    },
+    "source_episode": "60",
+    "updated_at": "2026-12-12T19:34:41+00:00"
   }
 }
