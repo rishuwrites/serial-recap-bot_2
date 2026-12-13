@@ -180,5 +180,19 @@
     },
     "source_episode": "423",
     "updated_at": "2026-12-12T19:35:24+00:00"
+  },
+  "cV8nPkOKq3k": {
+    "source_video_id": "cV8nPkOKq3k",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-13T19:36:58+00:00",
+        "media_id": "jp0cQrHEyFY",
+        "error": ""
+      }
+    },
+    "source_episode": "424",
+    "updated_at": "2026-12-13T19:36:58+00:00"
   }
 }
