@@ -166,5 +166,19 @@
     },
     "source_episode": "493",
     "updated_at": "2026-12-14T19:43:26+00:00"
+  },
+  "afBKwV-0uT8": {
+    "source_video_id": "afBKwV-0uT8",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-15T19:43:12+00:00",
+        "media_id": "RSBnmZyp8wc",
+        "error": ""
+      }
+    },
+    "source_episode": "494",
+    "updated_at": "2026-12-15T19:43:12+00:00"
   }
 }
