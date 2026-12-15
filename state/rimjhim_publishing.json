@@ -208,5 +208,19 @@
     },
     "source_episode": "425",
     "updated_at": "2026-12-14T19:37:22+00:00"
+  },
+  "Uj-5mEdXtwY": {
+    "source_video_id": "Uj-5mEdXtwY",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-15T19:40:51+00:00",
+        "media_id": "z0LNxnCDWA0",
+        "error": ""
+      }
+    },
+    "source_episode": "426",
+    "updated_at": "2026-12-15T19:40:51+00:00"
   }
 }
