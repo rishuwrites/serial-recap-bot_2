@@ -180,5 +180,19 @@
     },
     "source_episode": "92",
     "updated_at": "2026-12-15T19:36:34+00:00"
+  },
+  "8Vx1ZwdvfqU": {
+    "source_video_id": "8Vx1ZwdvfqU",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-16T19:35:33+00:00",
+        "media_id": "d0dqm7w4aFA",
+        "error": ""
+      }
+    },
+    "source_episode": "93",
+    "updated_at": "2026-12-16T19:35:33+00:00"
   }
 }
