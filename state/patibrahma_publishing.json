@@ -194,5 +194,19 @@
     },
     "source_episode": "495",
     "updated_at": "2026-12-16T19:38:25+00:00"
+  },
+  "G-Rsplk8nr4": {
+    "source_video_id": "G-Rsplk8nr4",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-18T19:38:57+00:00",
+        "media_id": "BHmat744QXQ",
+        "error": ""
+      }
+    },
+    "source_episode": "497",
+    "updated_at": "2026-12-18T19:38:57+00:00"
   }
 }
