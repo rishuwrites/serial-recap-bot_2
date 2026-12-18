@@ -194,5 +194,19 @@
     },
     "source_episode": "141",
     "updated_at": "2026-12-16T19:37:21+00:00"
+  },
+  "ObCe7CC0P-c": {
+    "source_video_id": "ObCe7CC0P-c",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-18T19:38:25+00:00",
+        "media_id": "MeTakcliA2o",
+        "error": ""
+      }
+    },
+    "source_episode": "143",
+    "updated_at": "2026-12-18T19:38:25+00:00"
   }
 }
