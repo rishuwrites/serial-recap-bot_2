@@ -194,5 +194,19 @@
     },
     "source_episode": "279",
     "updated_at": "2026-12-16T19:37:34+00:00"
+  },
+  "IXDUPC_hFKg": {
+    "source_video_id": "IXDUPC_hFKg",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-18T19:47:21+00:00",
+        "media_id": "mUMhyHrMH5w",
+        "error": ""
+      }
+    },
+    "source_episode": "281",
+    "updated_at": "2026-12-18T19:47:21+00:00"
   }
 }
