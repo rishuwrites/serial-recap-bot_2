@@ -208,5 +208,19 @@
     },
     "source_episode": "143",
     "updated_at": "2026-12-18T19:38:25+00:00"
+  },
+  "R463_vmbgjI": {
+    "source_video_id": "R463_vmbgjI",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-19T19:36:37+00:00",
+        "media_id": "7iUPwP3dRhM",
+        "error": ""
+      }
+    },
+    "source_episode": "144",
+    "updated_at": "2026-12-19T19:36:37+00:00"
   }
 }
