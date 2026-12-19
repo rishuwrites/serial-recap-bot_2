@@ -208,5 +208,19 @@
     },
     "source_episode": "497",
     "updated_at": "2026-12-18T19:38:57+00:00"
+  },
+  "u_-eqvAKmbU": {
+    "source_video_id": "u_-eqvAKmbU",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-19T19:42:04+00:00",
+        "media_id": "SlQcmB7knuY",
+        "error": ""
+      }
+    },
+    "source_episode": "498",
+    "updated_at": "2026-12-19T19:42:04+00:00"
   }
 }
