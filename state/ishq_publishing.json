@@ -208,5 +208,19 @@
     },
     "source_episode": "281",
     "updated_at": "2026-12-18T19:47:21+00:00"
+  },
+  "wq8qGpiH4oM": {
+    "source_video_id": "wq8qGpiH4oM",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-19T19:37:23+00:00",
+        "media_id": "8sFLlMsZmk0",
+        "error": ""
+      }
+    },
+    "source_episode": "282",
+    "updated_at": "2026-12-19T19:37:23+00:00"
   }
 }
