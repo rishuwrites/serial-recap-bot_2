@@ -208,5 +208,19 @@
     },
     "source_episode": "95",
     "updated_at": "2026-12-18T19:40:23+00:00"
+  },
+  "duPtEXYyD74": {
+    "source_video_id": "duPtEXYyD74",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-19T19:45:49+00:00",
+        "media_id": "_ayK2eix4QY",
+        "error": ""
+      }
+    },
+    "source_episode": "96",
+    "updated_at": "2026-12-19T19:45:49+00:00"
   }
 }
