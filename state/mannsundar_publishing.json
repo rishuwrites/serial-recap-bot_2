@@ -264,5 +264,19 @@
     },
     "source_episode": "1823",
     "updated_at": "2026-12-19T19:37:55+00:00"
+  },
+  "rEABKpkaDuM": {
+    "source_video_id": "rEABKpkaDuM",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-20T19:37:22+00:00",
+        "media_id": "uSoycPHmwMY",
+        "error": ""
+      }
+    },
+    "source_episode": "1824",
+    "updated_at": "2026-12-20T19:37:22+00:00"
   }
 }
