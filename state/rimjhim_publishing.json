@@ -264,5 +264,19 @@
     },
     "source_episode": "430",
     "updated_at": "2026-12-19T19:37:15+00:00"
+  },
+  "zDUzD2zfljw": {
+    "source_video_id": "zDUzD2zfljw",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-20T19:39:41+00:00",
+        "media_id": "8fKzMiNvv5M",
+        "error": ""
+      }
+    },
+    "source_episode": "431",
+    "updated_at": "2026-12-20T19:39:41+00:00"
   }
 }
