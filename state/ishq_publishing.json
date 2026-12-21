@@ -222,5 +222,19 @@
     },
     "source_episode": "282",
     "updated_at": "2026-12-19T19:37:23+00:00"
+  },
+  "QlayfbIU68g": {
+    "source_video_id": "QlayfbIU68g",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-21T19:36:41+00:00",
+        "media_id": "Vipo5BZfX3k",
+        "error": ""
+      }
+    },
+    "source_episode": "283",
+    "updated_at": "2026-12-21T19:36:41+00:00"
   }
 }
