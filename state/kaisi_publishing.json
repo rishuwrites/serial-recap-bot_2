@@ -222,5 +222,19 @@
     },
     "source_episode": "144",
     "updated_at": "2026-12-19T19:36:37+00:00"
+  },
+  "HEE0pBDF0uw": {
+    "source_video_id": "HEE0pBDF0uw",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-21T19:39:35+00:00",
+        "media_id": "ovcNcKjKntE",
+        "error": ""
+      }
+    },
+    "source_episode": "145",
+    "updated_at": "2026-12-21T19:39:35+00:00"
   }
 }
