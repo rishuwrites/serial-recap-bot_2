@@ -264,5 +264,19 @@
     },
     "source_episode": "501",
     "updated_at": "2026-12-23T19:43:59+00:00"
+  },
+  "ZpHBBNail5E": {
+    "source_video_id": "ZpHBBNail5E",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-24T19:53:13+00:00",
+        "media_id": "3kPLKJi9pZM",
+        "error": ""
+      }
+    },
+    "source_episode": "502",
+    "updated_at": "2026-12-24T19:53:13+00:00"
   }
 }
