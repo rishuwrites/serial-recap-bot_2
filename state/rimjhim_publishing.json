@@ -376,5 +376,19 @@
     },
     "source_episode": "438",
     "updated_at": "2026-12-27T19:41:24+00:00"
+  },
+  "XNnshLXUspo": {
+    "source_video_id": "XNnshLXUspo",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-28T19:56:00+00:00",
+        "media_id": "kvkx7s8_jlQ",
+        "error": ""
+      }
+    },
+    "source_episode": "439",
+    "updated_at": "2026-12-28T19:56:00+00:00"
   }
 }
