@@ -306,5 +306,19 @@
     },
     "source_episode": "288",
     "updated_at": "2026-12-26T19:37:17+00:00"
+  },
+  "aCblAzgpl9c": {
+    "source_video_id": "aCblAzgpl9c",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-28T19:38:25+00:00",
+        "media_id": "MxvrVgcYaJA",
+        "error": ""
+      }
+    },
+    "source_episode": "289",
+    "updated_at": "2026-12-28T19:38:25+00:00"
   }
 }
