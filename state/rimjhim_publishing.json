@@ -404,5 +404,19 @@
     },
     "source_episode": "440",
     "updated_at": "2026-12-29T19:53:45+00:00"
+  },
+  "6VKoOexpSPo": {
+    "source_video_id": "6VKoOexpSPo",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-31T19:36:05+00:00",
+        "media_id": "Vz-xgx2jdcs",
+        "error": ""
+      }
+    },
+    "source_episode": "442",
+    "updated_at": "2026-12-31T19:36:05+00:00"
   }
 }
