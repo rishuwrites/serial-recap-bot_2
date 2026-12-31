@@ -334,5 +334,19 @@
     },
     "source_episode": "506",
     "updated_at": "2026-12-29T19:40:25+00:00"
+  },
+  "dGzxsAti2Yo": {
+    "source_video_id": "dGzxsAti2Yo",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-31T19:47:54+00:00",
+        "media_id": "oy0ZE1a7lhI",
+        "error": ""
+      }
+    },
+    "source_episode": "508",
+    "updated_at": "2026-12-31T19:47:54+00:00"
   }
 }
