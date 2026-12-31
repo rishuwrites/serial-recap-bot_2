@@ -334,5 +334,19 @@
     },
     "source_episode": "104",
     "updated_at": "2026-12-29T19:39:06+00:00"
+  },
+  "wsoFV7wbYHA": {
+    "source_video_id": "wsoFV7wbYHA",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-31T19:53:13+00:00",
+        "media_id": "PaOW7SQiOzU",
+        "error": ""
+      }
+    },
+    "source_episode": "106",
+    "updated_at": "2026-12-31T19:53:13+00:00"
   }
 }
