@@ -418,5 +418,19 @@
     },
     "source_episode": "1256",
     "updated_at": "2026-12-31T19:37:50+00:00"
+  },
+  "9b8eGkA-Aok": {
+    "source_video_id": "9b8eGkA-Aok",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2027-01-01T19:39:48+00:00",
+        "media_id": "4eg_ctGMZ4A",
+        "error": ""
+      }
+    },
+    "source_episode": "1257",
+    "updated_at": "2027-01-01T19:39:48+00:00"
   }
 }
